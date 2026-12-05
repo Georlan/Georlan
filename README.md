@@ -1,4 +1,4 @@
-# Georlan Júnior
+<h1><img width="960" src="./assets/profile-banner.svg" alt="Georlan Júnior" /></h1>
 
 **Mecatrônica Industrial · IFCE, Campus Limoeiro do Norte**  
 Engenharia, ciência e computação.
@@ -13,8 +13,6 @@ Hardware, software, modelagem e experimentação. Meus interesses passam por ele
   <img src="https://img.shields.io/badge/OBA-Ouro-c49a38?style=flat-square" alt="OBA: medalha de ouro" />
   <img src="https://img.shields.io/badge/OBA-Prata-8b949e?style=flat-square" alt="OBA: medalha de prata" />
   <img src="https://img.shields.io/badge/OBA-Bronze-a66f47?style=flat-square" alt="OBA: medalha de bronze" />
-</p>
-<p>
   <img src="https://img.shields.io/badge/ONC-3_medalhas_de_prata-8b949e?style=flat-square" alt="ONC: três medalhas de prata" />
   <img src="https://img.shields.io/badge/Canguru_de_Matem%C3%A1tica-2_men%C3%A7%C3%B5es_honrosas-64748b?style=flat-square" alt="Canguru de Matemática: duas menções honrosas" />
 </p>
@@ -26,13 +24,13 @@ Tecnologia em Mecatrônica Industrial — **IFCE, Campus Limoeiro do Norte**.
 **Eletrônica e computação científica**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,arduino,matlab&theme=dark" height="40" alt="C, C++, Python, Arduino e MATLAB" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,arduino,matlab&theme=dark" height="36" alt="C, C++, Python, Arduino e MATLAB" />
 </p>
 
 **Desenvolvimento de software**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,fastapi,postgres,supabase,sqlite&theme=dark" height="40" alt="TypeScript, JavaScript, React, Next.js, FastAPI, PostgreSQL, Supabase e SQLite" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,fastapi,postgres,supabase,sqlite&theme=dark" height="36" alt="TypeScript, JavaScript, React, Next.js, FastAPI, PostgreSQL, Supabase e SQLite" />
 </p>
 
 **Ambiente de trabalho:** Linux, Git, Docker, VS Code e LaTeX.  
@@ -46,5 +44,5 @@ Tecnologia em Mecatrônica Industrial — **IFCE, Campus Limoeiro do Norte**.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.vercel.app?user=Georlan&theme=github-dark-blue&hide_border=true" width="70%" alt="Total de contribuições e sequência de atividade no GitHub" />
+  <img src="./profile/streak.svg" width="495" alt="Total de contribuições e sequência de atividade no GitHub" />
 </p>
