@@ -1,4 +1,4 @@
-<h1><img width="960" src="./assets/profile-banner.svg" alt="Georlan Júnior" /></h1>
+# Georlan Júnior
 
 **Mecatrônica Industrial · IFCE, Campus Limoeiro do Norte**  
 Engenharia, ciência e computação.
