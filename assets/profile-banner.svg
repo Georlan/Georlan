@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">Georlan Júnior</title>
+  <desc id="desc">Capa azul-escura com um desenho técnico de órbitas, eixos e trilhas de circuito.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#14283E"/><stop offset="1" stop-color="#102038"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#4C8FED" stop-opacity=".28"/><stop offset="1" stop-color="#4C8FED" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#85B3EF" stroke-opacity=".14"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="238" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="1" y="1" width="958" height="238" fill="url(#surface)"/>
+    <ellipse cx="759" cy="122" rx="250" ry="175" fill="url(#light)"/>
+    <path d="M666 0H960V240H539Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#6498DC" stroke-width="1.4">
+      <circle cx="752" cy="121" r="70" opacity=".7"/>
+      <circle cx="752" cy="121" r="93" stroke-dasharray="4 7" opacity=".62"/>
+      <circle cx="752" cy="121" r="36" opacity=".65"/>
+      <path d="M636 121H868M752 7V235" opacity=".38"/>
+      <path d="M610 183H667L696 154M806 87L835 58H899M821 168L850 197H910M691 73L674 56H635" opacity=".86"/>
+      <path d="m752 85 31 18v36l-31 18-31-18v-36z M721 103l31 18 31-18m-31 18v36" stroke="#A1C7FA"/>
+    </g>
+    <g fill="#ABD3FF"><circle cx="610" cy="183" r="4"/><circle cx="899" cy="58" r="4"/><circle cx="910" cy="197" r="4"/><circle cx="635" cy="56" r="4"/><circle cx="752" cy="121" r="4"/></g>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <rect x="55" y="63" width="34" height="4" rx="2" fill="#91C4FF"/>
+      <text x="54" y="140" fill="#F1F6FF" font-size="63" font-weight="750" letter-spacing="-1.8">Georlan Júnior</text>
+      <text x="57" y="181" fill="#B8D5F7" font-size="20" font-weight="550" letter-spacing="2.4">ENGENHARIA · CIÊNCIA · COMPUTAÇÃO</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="238" rx="20" fill="none" stroke="#436089" stroke-width="2"/>
+</svg>
